@@ -1,50 +1,75 @@
-# Laravel Layout System & Bootstrap 5
+# Laravel Controllers
 
 ## About the Project
 
-This project was created as part of my Laravel learning journey. The main goal was to understand how Laravel's Blade layout system works and how to integrate Bootstrap 5 to style web pages.
+This project is part of my journey into learning Laravel through practical examples.
 
-## What I Learned
+The main focus is on understanding Laravel Controllers, their role in the MVC architecture, and how they connect routes with views.
 
-During this project, I practiced and learned:
+I also had my first introduction to Laravel Migrations and Models.
 
-- How to create and use Blade layouts in Laravel.
-- How to organize views using reusable layout components.
-- How to use Blade template inheritance with `@extends`, `@section`, and `@yield`.
-- How to include reusable partial views with `@include`.
-- How to define and manage web routes in Laravel.
-- How to pass data from routes to Blade views.
-- How to integrate Bootstrap 5 into a Laravel project.
-- How to use Bootstrap classes for responsive layouts, forms, navigation bars, and footers.
-- How to create a responsive footer that stays at the bottom of the page.
+## Topics Covered
+
+### 1. Laravel Controllers
+
+- Creating controllers using Artisan commands.
+- Understanding the role of controllers in the MVC architecture.
+- Defining controller methods.
+- Handling HTTP requests.
+- Returning views from controllers.
+- Connecting routes with controller methods.
+
+### 2. Introduction to Migrations
+
+- Creating a database migration.
+- Defining basic table columns.
+- Running migrations using Artisan commands.
+
+### 3. Introduction to Models
+
+- Creating a Laravel model.
+- Understanding the basic purpose of models.
 
 ## Technologies Used
 
 - PHP
 - Laravel
-- Blade Templates
-- Bootstrap 5
-- HTML5
-- CSS3
-- JavaScript
+- MySQL
+- XAMPP
+- Blade
+- HTML
+- CSS
 - Git & GitHub
 
-## Project Purpose
+## Project Structure
 
-The purpose of this project was to gain practical experience with Laravel's view system, understand code organization, and learn how to build a consistent and responsive user interface using Bootstrap 5.
+```text
+app/
+├── Http/
+│   └── Controllers/
+│       ├── ContactController.php
+│       ├── HomepageController.php
+│       └── ShopController.php
+└── Models/
+    └── Product.php
 
-This project represents another step in my journey of learning PHP and Laravel development.
+database/
+└── migrations/
+    └── create_products_table.php
 
-## Screenshots
+resources/
+└── views/
+    ├── shop.blade.php
+    └── welcome.blade.php
 
-Homepage
-![Homepage](./screenshots/homepage.PNG)
+routes/
+└── web.php
+```
 
-About Page
-![About Page](./screenshots/about-page.PNG)
+## Learning Goals
 
-Contact Page
-![Contact Page](./screenshots/contact-page.PNG)
+Building a foundation in Laravel development and gradually exploring its core features through hands-on practice.
 
-Footer
-![Footer](./screenshots/footer.PNG)
+**Status:** In Progress
+
+**Purpose:** Learning Laravel through practical development.

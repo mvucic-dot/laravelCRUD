@@ -7,7 +7,17 @@
 @section("pageContent")
 
 <div class="container">
-   <h1>This is the shop page!</h1>
+
+    @foreach($products as $singleProduct )
+
+        @if($singleProduct == "iPhone 14" || $singleProduct == "iPhone 13 Pro")
+            <p> {{$singleProduct}} - Super SALE</p>
+        @else
+            <p>{{ $singleProduct }}</p>
+        @endif
+
+    @endforeach
+
 </div>
     
 @endsection

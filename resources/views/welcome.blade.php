@@ -8,7 +8,15 @@
 
 <div class="container">
   <h1>Welcome</h1>
-    <p>The current time is {{ date("h:i:s") }}</p>
+
+  @if($currentHour >=0 && $currentHour <=12 )
+    <p>Good morning!</p>
+  @else
+     <p>Good day!</p>
+  @endif
+
+  <p>The current time is {{ $currentTime }}</p>
+  
 </div>
     
 @endsection
