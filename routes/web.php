@@ -14,4 +14,11 @@ Route::get("/contact", [\App\Http\Controllers\ContactController::class, 'index']
 
 
 Route::get("/admin/all-contacts", [\App\Http\Controllers\ContactController::class, 'getAllContacts']);
+Route::post("/send-contact", [\App\Http\Controllers\ContactController::class, 'sendContact']);
+
+
+Route::get("/admin/add-product", [\App\Http\Controllers\ShopController::class, 'create']);
+Route::post("/send-product", [\App\Http\Controllers\ShopController::class, 'sendProduct']);
+Route::get("/admin/products", [\App\Http\Controllers\ShopController::class, 'getAllProducts']);
+
 

@@ -6,7 +6,7 @@
 
 @section("pageContent")
 
-<div class="container">
+<div class="container mt-6">
   <h1>Welcome</h1>
 
   @if($currentHour >=0 && $currentHour <=12 )
@@ -37,6 +37,32 @@
     </section>
 
   @endforeach
+
+</div>
+
+
+
+<div class="container d-flex justify-content-center align-items-center gap-2 mt-6"> 
+
+  <form action="/send-contact" method="POST">
+
+    <div>
+
+      @if($errors->any())
+
+        <p>Error: {{ $errors->first() }}</p>
+
+      @endif
+
+    </div>
+    <div class="d-flex">
+      {{ csrf_field() }}
+      <input type="email" name="email" placeholder="Enter your email "id="" required class="border">
+      <input type="text" name="subject" placeholder="Enter message subject" id="" required class="border">
+      <textarea name="message" id="" class="border"></textarea>
+      <button class="btn border">Contact us</button>
+    </div>
+  </form>
 
 </div>
     

@@ -1,4 +1,4 @@
-<ul class="nav justify-content-center">
+<ul class="nav justify-content-center p-3 bg-dark">
   <li class="nav-item">
     <a class="nav-link active" aria-current="page" href="/">Home</a>
   </li>

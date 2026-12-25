@@ -1,12 +1,8 @@
 @extends("layout")
 
-@section("pageTitle")
-    Shop page
-@endsection
-
 @section("pageContent")
 
-<div class="container">
+<div class="container mt-6">
     <div class="row g-4 justify-content-center">
 
         @foreach($products as $product)
