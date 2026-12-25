@@ -1,75 +1,17 @@
-# Laravel Controllers
+# Laravel Migrations & Models
 
-## About the Project
+This project represents my first steps in learning Laravel Migrations and Models.
 
-This project is part of my journey into learning Laravel through practical examples.
+### What I Learned
 
-The main focus is on understanding Laravel Controllers, their role in the MVC architecture, and how they connect routes with views.
+- Understanding Laravel Models and their purpose.
+- Creating and managing database migrations.
+- Defining database table structures.
+- Connecting Models with database tables.
+- Working with basic database operations in Laravel.
 
-I also had my first introduction to Laravel Migrations and Models.
+### Purpose
 
-## Topics Covered
+The goal of this project was to become familiar with Laravel's database structure and learn the fundamentals needed for further development.
 
-### 1. Laravel Controllers
-
-- Creating controllers using Artisan commands.
-- Understanding the role of controllers in the MVC architecture.
-- Defining controller methods.
-- Handling HTTP requests.
-- Returning views from controllers.
-- Connecting routes with controller methods.
-
-### 2. Introduction to Migrations
-
-- Creating a database migration.
-- Defining basic table columns.
-- Running migrations using Artisan commands.
-
-### 3. Introduction to Models
-
-- Creating a Laravel model.
-- Understanding the basic purpose of models.
-
-## Technologies Used
-
-- PHP
-- Laravel
-- MySQL
-- XAMPP
-- Blade
-- HTML
-- CSS
-- Git & GitHub
-
-## Project Structure
-
-```text
-app/
-├── Http/
-│   └── Controllers/
-│       ├── ContactController.php
-│       ├── HomepageController.php
-│       └── ShopController.php
-└── Models/
-    └── Product.php
-
-database/
-└── migrations/
-    └── create_products_table.php
-
-resources/
-└── views/
-    ├── shop.blade.php
-    └── welcome.blade.php
-
-routes/
-└── web.php
-```
-
-## Learning Goals
-
-Building a foundation in Laravel development and gradually exploring its core features through hands-on practice.
-
-**Status:** In Progress
-
-**Purpose:** Learning Laravel through practical development.
+This project provided me with a solid foundation for working with databases, Eloquent ORM, and more advanced Laravel features.

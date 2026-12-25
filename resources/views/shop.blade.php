@@ -7,17 +7,22 @@
 @section("pageContent")
 
 <div class="container">
+    <div class="row g-4 justify-content-center">
 
-    @foreach($products as $singleProduct )
+        @foreach($products as $product)
+            <div class="col-12 col-md-6 col-lg-4">
+                <section class="card h-100" style="max-width: 420px">
+                    <div class="card-body">
+                        <h1 class="card-title">{{ $product->name }}</h1>
+                        <p class="card-text">{{ $product->description }}</p>
+                        <h3 class="card-text">{{ $product->price }}&euro;</h3>
+                        <p class="card-text">{{ $product->quantity }}</p>
+                    </div>
+                </section>
+            </div>
+        @endforeach
 
-        @if($singleProduct == "iPhone 14" || $singleProduct == "iPhone 13 Pro")
-            <p> {{$singleProduct}} - Super SALE</p>
-        @else
-            <p>{{ $singleProduct }}</p>
-        @endif
-
-    @endforeach
-
+    </div>
 </div>
-    
+
 @endsection

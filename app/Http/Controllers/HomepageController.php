@@ -3,6 +3,7 @@
 namespace App\Http\Controllers;
 
 use Illuminate\Http\Request;
+use App\Models\Product;
 
 class HomepageController extends Controller
 {
@@ -11,6 +12,14 @@ class HomepageController extends Controller
         $currentHour = date("H");
 
         $currentTime = date("h:i:s");
-        return view('welcome', compact('currentTime', 'currentHour'));
+
+        $products = Product::latest()->take(6)->get();
+
+        return view('welcome', compact('currentTime', 'currentHour', 'products'));
+
     }
+
+    
+
+
 }
