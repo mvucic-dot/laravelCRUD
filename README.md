@@ -1,27 +1,43 @@
-# Laravel Form Validation & Database Operations
+# Laravel CRUD System
 
-This project represents another step in my Laravel learning journey, focusing on form validation and database operations.
+## About the Project
 
-### What I Learned
+This project is part of my ongoing journey of learning Laravel. I started building a basic product management system to practice working with database records, controllers, routes, and Blade views.
 
-- Understanding Laravel form validation.
-- Applying validation rules to user input.
-- Displaying validation error messages in Blade views.
-- Handling POST requests using Laravel controllers.
-- Using Eloquent ORM to insert data into a database.
-- Working with Laravel Models and mass assignment (`$fillable`).
-- Creating and processing forms using Blade templates.
+## Current CRUD Features
 
-### Project Features
+- **Create:** Add new products through a form with Laravel validation.
+- **Read:** Retrieve products from the database and display them dynamically in a Bootstrap table.
+- **Delete:** Remove products from the database using Eloquent ORM.
+- **Update:** Not implemented yet – planned as the next step.
 
-- Product creation form.
-- Server-side input validation.
-- Saving product data to a database.
-- Displaying products from the database.
-- Basic admin product management page.
+## What I Have Learned
 
-### Purpose
+- Creating and working with Laravel controllers.
+- Defining routes and connecting them to controller methods.
+- Using Eloquent ORM to retrieve, create, and delete database records.
+- Implementing basic form validation.
+- Displaying database records dynamically in Blade views.
+- Understanding named routes using the `name()` method.
+- Generating URLs with Laravel's `route()` helper instead of hardcoding paths.
 
-The goal of this project was to understand the fundamentals of handling user input, validating data, and storing information in a database using Laravel.
+## Technologies Used
 
-These skills provide a foundation for building more advanced Laravel applications.
+- PHP
+- Laravel
+- MySQL
+- Blade
+- Bootstrap
+- HTML / CSS
+
+## Project Status
+
+This project is a work in progress. The current implementation supports creating, viewing, and deleting products. Updating existing products is planned for a future stage.
+
+## Purpose
+
+The main goal of this project is to gain practical experience with Laravel and build a solid foundation for developing dynamic web applications.
+
+## Screenshot
+
+![Laravel CRUD System Screenshot](screenshots/products.PNG)

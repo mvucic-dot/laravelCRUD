@@ -21,4 +21,8 @@ Route::get("/admin/add-product", [\App\Http\Controllers\ShopController::class, '
 Route::post("/send-product", [\App\Http\Controllers\ShopController::class, 'sendProduct']);
 Route::get("/admin/products", [\App\Http\Controllers\ShopController::class, 'getAllProducts']);
 
+Route::get("/admin/delete-product/{product}", [\App\Http\Controllers\ShopController::class, 'delete'])->name('product.delete');
+
+Route::get("/admin/delete-contact/{contact}", [\App\Http\Controllers\ContactController::class, 'delete'])->name('contact.delete');
+
 

@@ -35,4 +35,18 @@ class ContactController extends Controller
 
         return redirect("/shop");
     }
+
+        public function delete($contact)
+    {
+        
+        $singleContact = ContactModel::where(['id' => $contact])->first();
+
+        if ($singleContact === null) {
+            abort(404);
+        }
+        
+        $singleContact->delete();
+
+        return redirect()->back();
+    }
 }

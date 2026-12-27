@@ -47,4 +47,18 @@ class ShopController extends Controller
 
         return redirect("/admin/products");
     }
+
+    public function delete($product)
+    {
+        
+        $singleProduct = Product::where(['id' => $product])->first();
+
+        if ($singleProduct === null) {
+            abort(404);
+        }
+        
+        $singleProduct->delete();
+
+        return redirect()->back();
+    }
 }
